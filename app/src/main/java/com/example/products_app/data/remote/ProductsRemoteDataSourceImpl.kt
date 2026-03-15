@@ -1,8 +1,9 @@
 package com.example.products_app.data.remote
 
 import com.example.products_app.data.model.Product
+import javax.inject.Inject
 
-class ProductsRemoteDataSourceImpl(
+class ProductsRemoteDataSourceImpl @Inject constructor(
     private val service: ProductService
 ) : RemoteDataSource {
 

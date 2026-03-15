@@ -1,8 +1,9 @@
 package com.example.products_app.data.local
 
 import com.example.products_app.data.model.Product
+import javax.inject.Inject
 
-class ProductsLocalDataSource(
+class ProductsLocalDataSource @Inject constructor(
     private val dao: ProductsDao,
 ) : LocalDataSource {
 
